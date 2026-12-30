@@ -11,7 +11,7 @@ Lucy would like it noted that she has been very good this year. She would also l
 
 Shopping for a dog person (or for the dog herself) is easier when you sort by what the gift does. Here's our list, grouped the way we'd actually pick for a friend.
 
-*(Quick disclosure: the links below are Amazon affiliate links. If you shop through them, Lucy earns a small commission at no extra cost to you.)*
+*(Quick disclosure: the links below are Amazon affiliate links. If you shop through them, Lucy earns a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.)*
 
 ## For the dog who works for treats
 

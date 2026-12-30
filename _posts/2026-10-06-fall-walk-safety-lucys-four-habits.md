@@ -38,7 +38,7 @@ The best part of a fall walk is what happens when it's over. We wipe off muddy p
 
 ## Lucy's fall walk gear
 
-*(Quick disclosure: the links below are Amazon affiliate links. If you shop through them, Lucy earns a small commission at no extra cost to you.)*
+*(Quick disclosure: the links below are Amazon affiliate links. If you shop through them, Lucy earns a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.)*
 
 **For the tick check: [K9 Advantix II, Large Dog](https://amzn.to/4rjnp0L){: data-umami-event="amazon-click" data-umami-event-product="k9-advantix" data-umami-event-source="post-fall-walk-safety-lucys-four-habits"}**: flea and tick prevention that keeps working after the weather cools off. As always, check with your vet about the right option for your dog.
 

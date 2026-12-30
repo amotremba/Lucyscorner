@@ -23,7 +23,7 @@ Then the actual autumn problem shows up: the air dries out, and so does everythi
 
 ## Lucy's Seasonal Transition Kit
 
-*(Quick disclosure: the links below are Amazon affiliate links — if you shop through them, Lucy earns a small commission at no extra cost to you.)*
+*(Quick disclosure: the links below are Amazon affiliate links — if you shop through them, Lucy earns a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.)*
 
 **The Summer Protector: [K9 Advantix II, Large Dog](https://amzn.to/4rjnp0L){: data-umami-event="amazon-click" data-umami-event-product="k9-advantix" data-umami-event-source="post-the-summer-to-fall-itch"}** — flea and tick prevention that keeps working past the point the weather cools off, because the bugs don't read a calendar.
 
